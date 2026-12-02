@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Organize suas tarefas de forma simples com o Tarefa em Dia.">
+  <title>Tarefa em Dia</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./script.js"></script>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div>
+        <p class="eyebrow">ORGANIZAÇÃO PESSOAL</p>
+        <h1>Tarefa em Dia<span>.</span></h1>
+        <p class="subtitle">Organize suas atividades, um passo de cada vez.</p>
+      </div>
+      <div class="date-card" aria-label="Seu espaço de organização">
+        <span class="date-icon">✓</span>
+        <span>Seu dia, suas tarefas</span>
+      </div>
+    </header>
+
+    <section class="summary" aria-label="Resumo das tarefas">
+      <article class="summary-card">
+        <span class="summary-label">Total</span>
+        <strong id="total-count">0</strong>
+      </article>
+      <article class="summary-card">
+        <span class="summary-label">Pendentes</span>
+        <strong id="pending-count">0</strong>
+      </article>
+      <article class="summary-card">
+        <span class="summary-label">Concluídas</span>
+        <strong id="completed-count">0</strong>
+      </article>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">SEU PLANEJAMENTO</p>
+          <h2>Minhas tarefas</h2>
+        </div>
+      </div>
+
+      <form id="task-form" class="task-form">
+        <label class="sr-only" for="task-input">Digite uma tarefa</label>
+        <input id="task-input" type="text" maxlength="100"
+               placeholder="O que você precisa fazer?" autocomplete="off" required>
+        <button type="submit">Adicionar tarefa <span aria-hidden="true">+</span></button>
+      </form>
+      <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+
+      <nav class="filters" aria-label="Filtrar tarefas">
+        <button class="filter-button active" data-filter="all" type="button">Todas</button>
+        <button class="filter-button" data-filter="pending" type="button">Pendentes</button>
+        <button class="filter-button" data-filter="completed" type="button">Concluídas</button>
+      </nav>
+
+      <ul id="task-list" class="task-list" aria-live="polite"></ul>
+      <div id="empty-state" class="empty-state">
+        <span class="empty-icon">✦</span>
+        <h3>Nenhuma tarefa por aqui</h3>
+        <p>Adicione uma tarefa para começar a organizar seu dia.</p>
+      </div>
+    </section>
+
+    <footer>
+      <span>Feito para ajudar você a manter tudo em dia.</span>
+      <span class="footer-mark">Tarefa em Dia ©</span>
+    </footer>
+  </main>
+</body>
+</html>

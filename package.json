@@ -1,0 +1,13 @@
+{
+  "name": "tarefa-em-dia",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Gerenciador de tarefas para demonstrar práticas de DevOps, CI e CD.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
