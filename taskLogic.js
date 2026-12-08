@@ -10,7 +10,7 @@ export function createTask(title, id) {
   return {
     id: id ?? globalThis.crypto.randomUUID(),
     title: cleanTitle,
-    completed: true //true
+    completed: false //true
   };
 }
 
