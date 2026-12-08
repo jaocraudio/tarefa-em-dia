@@ -7,7 +7,7 @@ test('cria uma tarefa com título e status pendente', () => {
   assert.deepEqual(task, {
     id: 'id-1',
     title: 'Estudar DevOps',
-    completed: false
+    completed: false // true
   });
 });
 
